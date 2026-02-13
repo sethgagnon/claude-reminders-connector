@@ -1,0 +1,36 @@
+{
+  "name": "apple-reminders-mcp",
+  "version": "1.0.0",
+  "description": "Apple Reminders connector for Claude — MCP server for reading, creating, and managing reminders",
+  "type": "module",
+  "bin": {
+    "apple-reminders-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && cp -r src/jxa build/jxa && chmod +x build/index.js",
+    "start": "node build/index.js",
+    "dev": "npx tsx src/index.ts"
+  },
+  "files": [
+    "build"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.12.0",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apple-reminders",
+    "mcp",
+    "claude",
+    "model-context-protocol",
+    "productivity"
+  ],
+  "license": "MIT"
+}
